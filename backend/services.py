@@ -18,7 +18,7 @@ MAX_OUTPUT_TOKENS = 300
 client = genai.Client(
     api_key=os.getenv("GEMINI_API_KEY"),
 http_options=types.HttpOptions(
-        timeout=10_000  # 10 seconds, measured in milliseconds
+        timeout=30_000  # 30 seconds, measured in milliseconds
     ),
 )
 class GeminiUnavailable(Exception):
