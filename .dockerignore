@@ -1,0 +1,11 @@
+.env
+.venv
+.git
+.gitignore
+.idea
+.junie
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+journal_db.dump
